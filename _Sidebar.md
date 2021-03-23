@@ -5,7 +5,6 @@
 * Historias de usuario luis peñaloza
 ---------------
 ####Diseño
-
-*Diseño UML de la solucion 
+* Diseño UML de la solucion 
 
 
