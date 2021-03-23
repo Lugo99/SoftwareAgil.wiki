@@ -1,6 +1,11 @@
 # Proyecto practicas de ingenieria SoftwareAgil
 ### integrantes
 
-Nombre                             correo
-luis antonio peñaloza lugo         luis.penaloza@trycore.com.co
 
+Nombre   
+                        
+luis antonio peñaloza lugo        
+
+Correo
+
+luis.penaloza@trycore.com.co
